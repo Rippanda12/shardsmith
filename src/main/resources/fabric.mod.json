@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "shardsmith",
+  "version": "${version}",
+  "name": "Shardsmith",
+  "description": "In-game Hypixel SkyBlock shard fusion planner: cheapest or fastest path to any attribute shard, with alternatives, inventory and Kuudra support. Calculation logic ported from SkyShards by Campionnn (MIT).",
+  "authors": ["rippanda12"],
+  "contributors": ["Campionnn (SkyShards calculation logic and data)"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/shardsmith/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.rippanda12.shardsmith.Shardsmith"],
+    "modmenu": ["dev.rippanda12.shardsmith.ModMenuEntry"],
+    "emi": ["dev.rippanda12.shardsmith.emi.ShardsmithEmiPlugin"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": "~${minecraft}",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*",
+    "emi": "*"
+  },
+  "mixins": ["shardsmith.mixins.json"],
+  "custom": {
+    "modmenu": { "links": { "modmenu.credits": "https://github.com/Campionnn/SkyShards" } }
+  }
+}
