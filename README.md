@@ -11,6 +11,10 @@ Pick any attribute shard and Shardsmith works out the cheapest (Bazaar) or faste
 - **Max** fills the quantity needed to max the attribute.
 - With [SkyEMI](#working-with-skyemi): counts shards you own, reads /am progress, and sends the plan to EMI's recipe tree.
 
+## Requirements
+- [Fabric API](https://modrinth.com/mod/fabric-api)
+- Optional: [SkyEMI](https://github.com/Rippanda12/skyemi), [PF-EMI](https://modrinth.com/mod/pf-emi), [Mod Menu](https://modrinth.com/mod/modmenu).
+
 ## Usage
 - `/shardsmith [shard]` (or `/fuse`): open the planner, optionally on a shard (name, `SHARD_GROVE`, or `C1`).
 - `/shardsmith options`: open with the Options drawer showing. Mod Menu's config button does the same.
@@ -19,7 +23,7 @@ Pick any attribute shard and Shardsmith works out the cheapest (Bazaar) or faste
 Settings are saved to `config/shardsmith/settings.json` (an old `config/skyshards` folder is moved there).
 
 ## Working with SkyEMI
-Shardsmith runs on its own. When SkyEMI is installed it fills in item icons, owned shards, attribute progress and the reset hook, With EMI also installed, Shardsmith registers its own shard fusion recipes (`shardsmith:fusion`, cheapest pair first, alternatives in the tooltip) and the fusion plan gets a "Send to EMI" button. EMI's "+" on a fusion recipe walks you through the fusion in the Fusion Box, or opens the planner for that shard anywhere else.
+Shardsmith runs on its own. When [SkyEMI](https://github.com/Rippanda12/skyemi) is installed it fills in item icons, owned shards, attribute progress and the reset hook, With EMI also installed, Shardsmith registers its own shard fusion recipes (`shardsmith:fusion`, cheapest pair first, alternatives in the tooltip) and the fusion plan gets a "Send to EMI" button. EMI's "+" on a fusion recipe walks you through the fusion in the Fusion Box, or opens the planner for that shard anywhere else.
 
 ## Building
 Java 25. `./gradlew build` → `build/libs/shardsmith-<version>+26.2.jar`.
